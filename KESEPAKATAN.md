@@ -24,7 +24,7 @@ Normalisasi ini hanya diterapkan saat skoring. File di `annotation/` tidak diuba
 ## 4. Metrik Evaluasi
 - WER dan CER dihitung dengan `jiwer` secara corpus-level: total kesalahan seluruh test set dibagi total kata (WER) atau total karakter (CER) referensi, bukan rata-rata per utterance.
 - Spasi ikut dihitung sebagai karakter pada CER.
-- Normalisasi dan perhitungan metrik memakai `scoring.py` di repositori ini agar implementasi kedua kelompok sama.
+- Setiap kelompok mengimplementasikan normalisasi dan perhitungan metrik di repositorinya masing-masing sesuai aturan di atas.
 
 ## 5. Yang Boleh Berbeda
 Checkpoint pretrained, hyperparameter, kode pelatihan, variasi eksperimen, dan analisis masing-masing kelompok. Cantumkan nama model, versi, dan sumber di laporan.
